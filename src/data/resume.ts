@@ -6,6 +6,7 @@ export const profile = {
   location: "Shiraz, Iran",
   email: "milad.bhzz@gmail.com",
   github: "https://github.com/miladxyz",
+  resumePdf: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/Milad-Bahramzadeh-Resume.pdf`,
   websites: [
     { label: "candledecoder.com", href: "https://candledecoder.com" },
     { label: "yadmad.com", href: "https://yadmad.com" },
@@ -36,7 +37,7 @@ export const experience: Job[] = [
     company: "Candle Decoder",
     role: "Founder & Web Developer",
     period: "Present",
-    location: "Iran",
+    location: "Netherlands",
     blurb: "Forex trading education brand and YouTube channel (@candledecoder)",
     href: "https://candledecoder.com",
     points: [
@@ -59,10 +60,22 @@ export const experience: Job[] = [
     tags: ["Next.js", "TypeScript", "RTL", "MongoDB"],
   },
   {
+    company: "Doctoreto",
+    role: "Frontend Web Developer",
+    period: "March 2022 – November 2022",
+    location: "Iran",
+    points: [
+      "Built high-performance frontend features with React.js and Next.js to streamline user workflows.",
+      "Optimized existing applications, reducing load times and improving rendering efficiency.",
+      "Contributed to sprint planning and code reviews in an Agile team.",
+    ],
+    tags: ["React", "Next.js", "Performance"],
+  },
+  {
     company: "Airin Media (Postpace)",
     role: "Frontend Web Developer",
-    period: "Oct 2019 – 2023",
-    location: "Iran · Remote",
+    period: "October 2019 – 2023",
+    location: "France · Remote",
     points: [
       "Built and maintained responsive web interfaces in React.js, using Redux and TypeScript for maintainable, type-safe code.",
       "Took part in the product's migration from React to Next.js, improving performance and rendering efficiency.",
@@ -72,18 +85,6 @@ export const experience: Job[] = [
       "Worked fully remotely during COVID-19 with designers, backend developers, and product managers, planning sprints and running code reviews in Jira with Git workflows and the Atlassian Team Playbook.",
     ],
     tags: ["React", "Next.js", "Redux", "GraphQL", "Playwright", "Cypress"],
-  },
-  {
-    company: "Doctoreto",
-    role: "Frontend Web Developer",
-    period: "Mar 2022 – Nov 2022",
-    location: "Iran",
-    points: [
-      "Built high-performance frontend features with React.js and Next.js to streamline user workflows.",
-      "Optimized existing applications, reducing load times and improving rendering efficiency.",
-      "Contributed to sprint planning and code reviews in an Agile team.",
-    ],
-    tags: ["React", "Next.js", "Performance"],
   },
   {
     company: "Sinamin",

@@ -54,12 +54,21 @@ export default function Home() {
               </li>
             ))}
           </ul>
-          <a
-            href={`mailto:${profile.email}`}
-            className="rounded-md border border-accent/60 px-4 py-1.5 text-sm text-accent transition-colors hover:bg-accent hover:text-ink"
-          >
-            Hire me
-          </a>
+          <div className="flex items-center gap-3">
+            <a
+              href={profile.resumePdf}
+              download
+              className="hidden text-sm text-mute transition-colors hover:text-paper sm:inline"
+            >
+              Resume ↓
+            </a>
+            <a
+              href={`mailto:${profile.email}`}
+              className="rounded-md border border-accent/60 px-4 py-1.5 text-sm text-accent transition-colors hover:bg-accent hover:text-ink"
+            >
+              Hire me
+            </a>
+          </div>
         </nav>
       </header>
 
@@ -90,8 +99,16 @@ export default function Home() {
                 See my work
               </a>
               <a
+                href={profile.resumePdf}
+                download
+                className="inline-flex items-center gap-2 rounded-md border border-line px-6 py-3 font-medium transition-colors hover:border-paper"
+              >
+                Download resume
+                <svg aria-hidden width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" /></svg>
+              </a>
+              <a
                 href={`mailto:${profile.email}`}
-                className="rounded-md border border-line px-6 py-3 font-medium transition-colors hover:border-paper"
+                className="rounded-md px-2 py-3 font-medium text-mute transition-colors hover:text-paper"
               >
                 {profile.email}
               </a>
@@ -272,6 +289,13 @@ export default function Home() {
                 className="mt-8 inline-block rounded-md bg-accent px-8 py-3 font-medium text-ink transition-transform hover:-translate-y-0.5"
               >
                 Say hello
+              </a>
+              <a
+                href={profile.resumePdf}
+                download
+                className="mt-8 ml-4 inline-block rounded-md border border-line px-8 py-3 font-medium transition-colors hover:border-paper"
+              >
+                Download resume
               </a>
               <div className="mt-10 flex flex-wrap justify-center gap-6 font-mono text-sm text-mute">
                 <a href={profile.github} target="_blank" rel="noreferrer" className="hover:text-accent">
